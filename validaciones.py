@@ -7,7 +7,7 @@ def ingresar_contrasena(contrasena) -> str:
     Args:
         (str) , cadena de caracteres que ingresa el usuario
     returns:
-            (str) , retorna la contraseña válida
+            
     """
 
     validacion = 1
@@ -76,7 +76,6 @@ def validar_seguridad(contrasena) -> str:
     letras = 0
     numero = 0
     simbolo = 0
-    evaluacion = ""
 
 
     for i in range(len(cantidad_letras)):
@@ -107,16 +106,22 @@ def validar_seguridad(contrasena) -> str:
         print(f"Nivel de seguridad '{evaluacion}' su contraseña contiene {largo} caracteres y son todos letras")
 
 
-    elif 8 <= largo <= 9 and letras != 0 and numero != 0:
-        evaluacion = "Media"
-        print(f"Nivel de seguridad '{evaluacion}' su contraseña contiene {largo} caracteres. Son números y letras")
+    if 9 <= largo <= 11:
 
+        if  letras != 0 and numero != 0 and simbolo !=0:
+            evaluacion = "Media"
+            print(f"Nivel de seguridad '{evaluacion}' su contraseña contiene {largo} caracteres. Son números, símbolos y letras")
 
-    elif largo >= 12 and simbolo !=0 and letras != 0 and numero != 0:
+        elif 9 <= largo <= 11 and letras != 0 and numero != 0:
+            evaluacion = "Media"
+            print(f"Nivel de seguridad '{evaluacion}' su contraseña contiene {largo} caracteres. Son números y letras")
+    
+
+    if largo >= 12 and simbolo !=0 and letras != 0 and numero != 0:
         evaluacion = "Fuerte"
         print(f"Nivel de seguridad '{evaluacion}' su contraseña contiene {largo} caracteres. Son números, símbolos y letras")    
 
 
 
-    return evaluacion
+    
 
