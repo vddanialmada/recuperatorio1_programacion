@@ -1,5 +1,13 @@
 # 3. Contar tipos de caracteres
-def contar_caracter(usuario_valido):
+def contar_caracter(usuario_valido : str) -> None:
+    """
+    Cuenta la cantidad de cada tipo de caracteres que contiene el nombre usuario
+
+    Args:
+        usuario_valido (str): Recibe por parámetro el nombre usuario que fue ingresado.
+    Returns:
+        (None): No retorna ningún valor. 
+    """
 
     cantidad_letra = 0
     cantidad_numero = 0
@@ -27,7 +35,15 @@ def contar_caracter(usuario_valido):
 
 
 # 4. Buscar carácter específico
-def buscar_caracter(usuario_valido):
+def buscar_caracter(usuario_valido : str) -> None:
+    """
+    Busca un caracter, que se ingresa de forma manual en el nombre usuario.
+
+    Args:
+        usuario_valido (str): Recibe por parámetro el nombre usuario que fue ingresado.
+    Returns:
+        (None): No retorna ningún valor.
+    """
 
     caracter_a_buscar = input("\nElija un carácter a buscar en el usuario ingresado: ")
 
@@ -46,7 +62,15 @@ def buscar_caracter(usuario_valido):
 
 
 # 5. Mostrar usuario espejado
-def invertir_usuario(usuario_valido):
+def invertir_usuario(usuario_valido : str) -> None:
+    """
+    Muestra el nombre usuario. luego el mismo pero invertido y concatenado al original, de manera espejada.
+
+    Args:
+        usuario_valido (str): Recibe por parámetro el nombre usuario que fue ingresado.
+    Returns:
+        (None): No retorna ningún valor.
+    """
 
     usuario_invertido = " "
     for i in range(len(usuario_valido) - 1, -1, -1):
@@ -59,13 +83,20 @@ def invertir_usuario(usuario_valido):
 
 
 # 7. Verificar si el usuario es simétrico
-def verificar_simetria(usuario_valido):
+def verificar_simetria(usuario_valido : str) -> None:
+    """
+    Verifica si el nombre usuario es simétrico y si las dos mitades valen iguales.
+
+     Args:
+        usuario_valido (str): Recibe por parámetro el nombre usuario que fue ingresado.
+    Returns:
+        (None): No retorna ningún valor.
+    """
 
     largo = len(usuario_valido)
 
     if largo % 2 != 0:
         print('El usuario ingresado "NO ES SIMÉTRICO"')
-
     else:
         mitad_usuario = largo // 2
         simetrico = 0
@@ -81,13 +112,16 @@ def verificar_simetria(usuario_valido):
 
 
 #8. Ordenar carácteres del usuario
-def ordenar_caracteres(usuario_valido):
-    """ordenar los caracteres recibidos por parametro de manera ascendente/descendente.(código ASCII)
+def ordenar_caracteres(usuario_valido : str) -> None:
+    """
+    Ordena los caracteres del nombre usuario de manera ascendente/descendente.(código ASCII).
+    De manera manual.
 
-    Args:
-        (str), cadena de caracteres que ingresa el usuario
-    returns:
-            (str), retorna el usuario según ordenamiento"""
+     Args:
+        usuario_valido (str): Recibe por parámetro el nombre usuario que fue ingresado.
+    Returns:
+        (None): No retorna ningún valor.
+    """
 
     print("\nELIJA EL MODO QUE QUIERA ORDENAR LOS CARACTERES")
     modo = input(

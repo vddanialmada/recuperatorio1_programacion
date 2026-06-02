@@ -1,5 +1,13 @@
 # 2. Validar formato del usuario
-def buscar_en_cadena(usuario_valido):
+def buscar_en_cadena(usuario_valido : str) -> None:
+    """
+    Valida si el nombre usuario tiene un un formato (Básico, Intermedio, Avanzado o sin categoría)
+
+    Args:
+        usuario_valido (str): Recibe por parámetro el nombre usuario que fue ingresado.
+    Returns:
+        (None): No retorna ningún valor. 
+    """
     buscar_letra = "abcdefghijklmnñopqrstuvwxyzABCDEFGHIJKLMNÑOPQRSTUVWXYZ"
     buscar_numero = "0123456789"
     buscar_simbolo = "._"
